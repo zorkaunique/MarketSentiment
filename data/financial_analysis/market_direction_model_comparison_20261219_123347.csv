@@ -1,0 +1,4 @@
+Model,Observations,Correct_predictions,Incorrect_predictions,Directional_accuracy_pct,Macro_F1
+Qwen,275,99,176,36.0,0.3342
+FinBERT,275,88,187,32.0,0.3036
+FinSense,275,87,188,31.64,0.2677

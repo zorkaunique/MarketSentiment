@@ -1,0 +1,14 @@
+
+data/filtered, split data/news_filtered.csv
+finsense_finetuned/model.safetensors
+data/filtered, split data/news_filtered.csv
+finsense_finetuned/
+full_history/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+.env

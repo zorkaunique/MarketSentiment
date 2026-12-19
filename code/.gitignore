@@ -1,0 +1,11 @@
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+finsense_finetuned/
+full_history/
+data/filtered, split data/news_filtered.csv
+*.pt
+*.pth
+*.bin
+*.safetensors
+.env

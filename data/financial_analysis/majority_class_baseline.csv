@@ -1,0 +1,2 @@
+Baseline,Predicted_direction,Observations,Correct_predictions,Incorrect_predictions,Accuracy_pct
+Always predict majority class,positive,275,155,120,56.36

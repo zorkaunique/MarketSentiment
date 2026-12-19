@@ -1,0 +1,10 @@
+Model,Actual_direction,Predicted_negative,Predicted_neutral,Predicted_positive
+FinSense,negative,12,50,38
+FinSense,neutral,2,10,8
+FinSense,positive,16,74,65
+FinBERT,negative,23,46,31
+FinBERT,neutral,3,14,3
+FinBERT,positive,20,84,51
+Qwen,negative,37,41,22
+Qwen,neutral,5,10,5
+Qwen,positive,38,65,52
